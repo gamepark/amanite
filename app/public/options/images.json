@@ -1,0 +1,7 @@
+{
+  "identities.1": { "src": "/options/identity-1.webp", "width": 960, "height": 540 },
+  "identities.2": { "src": "/options/identity-2.webp", "width": 960, "height": 540 },
+  "identities.3": { "src": "/options/identity-3.webp", "width": 960, "height": 540 },
+  "identities.4": { "src": "/options/identity-4.webp", "width": 960, "height": 540 },
+  "option.beginner": { "src": "/options/beginner.webp", "width": 1280, "height": 720 }
+}
